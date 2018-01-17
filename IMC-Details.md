@@ -3,6 +3,6 @@ Well, thanks to FMLInterModComms, you can!
 
 All you have to do is include this code in the pre-initialization phase for each item/block:
 ```java
-FMLInterModComms.sendMessage("craftmatter", "CRAFT_VALUE_REGISTRATION", new ItemStack(Blocks.OBSIDIAN));
-FMLInterModComms.sendMessage("craftmatter", "CRAFT_VALUE_REGISTRATION", 64 + "");
+FMLInterModComms.sendMessage("craftmatter", "MATTER_VALUE_REGISTRATION", new ItemStack(Blocks.OBSIDIAN));
+FMLInterModComms.sendMessage("craftmatter", "MATTER_VALUE_REGISTRATION", 64 + "");
 ```
