@@ -1,5 +1,5 @@
 # API  
-If you want to register an item to a value, but IMC doesn't give you enough control, try using the api.  
+If you want to register an item to a value, but IMC doesn't give you enough control, try using the API.  
 ## build.gradle  
 To start, modify the build.gradle file, and add these lines (not in buildscript)
 ```
